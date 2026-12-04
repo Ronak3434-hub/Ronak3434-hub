@@ -92,7 +92,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/vinita8981/vinita8981/gh-pages/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/Ronak3434-hub/Ronak3434-hub/gh-pages/github-contribution-grid-snake.svg"
     alt="GitHub Contribution Snake"
   />
 </p>
